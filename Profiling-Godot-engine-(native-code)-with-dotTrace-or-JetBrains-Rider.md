@@ -2,7 +2,7 @@ The following instruction is Windows-only. Native profiling in JetBrains dotTrac
 For this instructions, I have in mind a case when there is some code, which is slowing down the main thread. 
 For the example I have put a heavy code inside the `_input` method in GDScript. However it doesn't matter, which bindings were used GDScript, C#, Rust or any other. 
 
-1. Follow the Godot [docs](https://docs.godotengine.org/en/stable/contributing/development/compiling/compiling_for_windows.html) to compile the engine from source and generate sln file.
+1. Follow the Godot [docs](https://docs.godotengine.org/en/stable/contributing/development/compiling/compiling_for_windows.html) to compile the engine from source and generate sln file. Alternatively, you may use un-official builds with native symbols linked [here](https://github.com/godotengine/godot-proposals/issues/1342)
 
 2. Open sln in Rider
 
