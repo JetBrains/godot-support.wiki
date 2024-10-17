@@ -25,3 +25,5 @@ Expand the tree until realizing which operation took time.
 
 In this case, there is some heavy code inside the _input method in GDScript
 <img width="603" alt="image" src="https://github.com/user-attachments/assets/6f837655-83b8-4953-8610-228962b4609b">
+
+Please let me know, what you think about this instruction and the JetBrains native profiling in [here](https://github.com/JetBrains/godot-support/issues/223).
