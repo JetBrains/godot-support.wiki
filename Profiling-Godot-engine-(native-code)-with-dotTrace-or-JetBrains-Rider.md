@@ -27,3 +27,12 @@ In this case, there is some heavy code inside the _input method in GDScript
 <img width="603" alt="image" src="https://github.com/user-attachments/assets/6f837655-83b8-4953-8610-228962b4609b">
 
 Please let me know, what you think about this instruction and the JetBrains native profiling in [here](https://github.com/JetBrains/godot-support/issues/223).
+
+Minor dotTrace requests filed, while preparing this doc:
+* [DTRC-31337](https://youtrack.jetbrains.com/issue/DTRC-31337) Navigation from the native profiling snapshot doesn't work
+* [DTRC-31338](https://youtrack.jetbrains.com/issue/DTRC-31338) Attempt to open snapshot in a Standalone dotTrace
+* [DTRC-31336](https://youtrack.jetbrains.com/issue/DTRC-31336) Change Standalone path automatically changes working dir
+* [DTRC-31341](https://youtrack.jetbrains.com/issue/DTRC-31341) Main thread should be the first one (Rider integration)
+* [DTRC-31342](https://youtrack.jetbrains.com/issue/DTRC-31342) DPA: enable per run-configuration
+* [DTRC-31343](https://youtrack.jetbrains.com/issue/DTRC-31343) DPA: Filterning doesn't work for native code
+* [DTRC-31344](https://youtrack.jetbrains.com/issue/DTRC-31344) Run->"Profile running process" usability
