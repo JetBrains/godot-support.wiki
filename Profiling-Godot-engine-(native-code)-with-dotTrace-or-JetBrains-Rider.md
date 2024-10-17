@@ -28,7 +28,7 @@ In this case, there is some heavy code inside the _input method in GDScript
 
 Please let me know, what you think about this instruction and the JetBrains native profiling in [here](https://github.com/JetBrains/godot-support/issues/223).
 
-Minor dotTrace requests filed, while preparing this doc:
+Minor dotTrace requests which I filed, while preparing this doc:
 * [DTRC-31337](https://youtrack.jetbrains.com/issue/DTRC-31337) Navigation from the native profiling snapshot doesn't work
 * [DTRC-31338](https://youtrack.jetbrains.com/issue/DTRC-31338) Attempt to open snapshot in a Standalone dotTrace
 * [DTRC-31336](https://youtrack.jetbrains.com/issue/DTRC-31336) Change Standalone path automatically changes working dir
