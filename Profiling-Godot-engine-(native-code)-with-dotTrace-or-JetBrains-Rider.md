@@ -1,6 +1,7 @@
-The following instruction is Windows-only. Native profiling in JetBrains dotTrace and Rider is currently Windows-only.
-For this instructions, I have in mind a case when there is some code, which is slowing down the main thread. 
-For the example I have put a heavy code inside the `_input` method in GDScript. However it doesn't matter, which bindings were used GDScript, C#, Rust or any other. 
+> The following instruction is Windows-only. Native profiling in JetBrains dotTrace and Rider is currently Windows-only.
+
+For this guide, I have in mind a case when there is some code, which is slowing down the main thread. 
+For the example I have put a heavy code inside the `_input` method in GDScript. However it doesn't matter, which bindings were used GDScript, C#, Rust or any other. This guide is intended to cover a use-case when using the Godot GDScript profiler is not enough and you need to see what is happening in the native code of the engine.
 
 1. Follow the Godot [docs](https://docs.godotengine.org/en/stable/contributing/development/compiling/compiling_for_windows.html) to compile the engine from source and generate sln file. Alternatively, you may use un-official builds with native symbols linked [here](https://github.com/godotengine/godot-proposals/issues/1342)
 
