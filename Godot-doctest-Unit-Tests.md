@@ -15,7 +15,7 @@ For example: godot/modules/noise/tests/test_fastnoise_lite.h, test [FastNoiseLit
 5. You can run or debug a test using the gutter icon next to the test declaration.
 <img width="750" alt="image" src="https://github.com/user-attachments/assets/bb511563-f656-47c2-8818-cdd3a51ad054" />
 
-6. For **Rider 2025.1** an additional step is required. Open **Project Properties** on `godot` project in Rider and add `--test` to the Program Arguments.
+6. For **Rider 2025.1** an additional step is required. Open **Project Properties** on `godot` project in Rider and add `--test` to the Command Arguments.
 <img width="1530" alt="image" src="https://github.com/user-attachments/assets/f6c43ccf-8548-4ffa-9f20-3a3df52ae486" />
 
 # Fixes made in Rider 2025.2:
