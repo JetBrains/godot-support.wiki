@@ -11,7 +11,7 @@ In future any change in the memory layout of a supported type would require adju
 	2. Verify specific field values match known test data (e.g. array size=1, int value=42, string content).
 	3. Write natvis expressions only after the field offsets are confirmed.
 
-	Evaluator constraints (JetBrains natvis engine, I haven't checked anything else):
+	Evaluator constraints (JetBrains natvis engine):
 	- Supports: reinterpret_cast, pointer arithmetic on built-in types, array indexing ([n]), Intrinsics
 	- Does NOT support: calling member functions (e.g. size())
 	- Nested type visualizers work: `{*(godot::String*)(opaque+8)}` delegates to the String natvis entry
