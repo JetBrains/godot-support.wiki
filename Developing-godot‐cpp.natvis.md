@@ -1,5 +1,7 @@
 # Developer notes
 
+While working on https://github.com/godotengine/godot-cpp/pull/1977
+
 At the current state AI would not help immediately generate a natvis entry for such complicated types as `godot::` ones.
 In future any change in the memory layout of a supported type would require adjustments of the natvis.
 
