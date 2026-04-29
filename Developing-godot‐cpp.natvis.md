@@ -1,5 +1,32 @@
+# Developer notes
+
+At the current state AI would not help immediately generate a natvis entry for such complicated types as `godot::` ones.
+In future any change in the memory layout of a supported type would require adjustments of the natvis.
+
+	Approach:
+	1. For each type, inspect `opaque` bytes in LLDB using `memory read -size 8 -count N -format address` on
+	   the address stored in opaque (e.g. `*(void**)demo_type.opaque`) to map the actual field layout.
+	2. Verify specific field values match known test data (e.g. array size=1, int value=42, string content).
+	3. Write natvis expressions only after the field offsets are confirmed.
+
+	Evaluator constraints (JetBrains natvis engine, I haven't checked anything else):
+	- Supports: reinterpret_cast, pointer arithmetic on built-in types, array indexing ([n]), Intrinsics
+	- Does NOT support: calling member functions (e.g. size())
+	- Nested type visualizers work: `{*(godot::String*)(opaque+8)}` delegates to the String natvis entry
+
+	Patterns used:
+	- Opaque wrapper types (String, StringName, Array, Dictionary, ...): cast opaque slice to the
+	  godot-cpp type pointer — `*(godot::TypeName*)(opaque+N)` — and let that type's natvis handle display
+	- Engine heap-allocated types stored as pointer (Transform2D, AABB, Basis, ...): double-deref —
+	  `**(godot::TypeName**)(opaque+N)`
+	- Engine internals without a godot-cpp wrapper (ArrayPrivate, CowData, HashMap): use raw
+	  reinterpret_cast + index arithmetic, document offsets with a comment verified by LLDB
+
+
+# Sample data
+
 ```
-// --- demo: An instance of every type for debugger inspection ---
+        // --- demo: An instance of every type for debugger inspection ---
         String            demo_string            = String("hello world");
         StringName        demo_string_name       = StringName("demo_string_name");
         NodePath          demo_node_path         = NodePath("Node/Child/Grandchild");
